@@ -1,16 +1,16 @@
-Hii, welcome to Mellowmake!
+# Hii, welcome to Mellowmake!
 
-Imagine. Explore. Create.
+### Imagine. Explore. Create.
 
 Mellowmake is an independent youth organization bringing together technology and creativity to empower young people to explore ideas, develop their interests, create meaningful work, and shape the future.
 
 We believe that curiosity deserves room to grow, ideas deserve opportunities to become reality, and young people should have the freedom to make an impact today.
 
-About Us
+## About Us
 
 Mellowmake is built around two interconnected pillars:
 
-Technology
+### Technology
 
 Exploring the technologies shaping our world and building those that will shape our future.
 
@@ -22,7 +22,7 @@ Our areas of interest include:
 - Cybersecurity and Networks
 - Infrastructure and Emerging Technologies
 
-Creativity
+### Creativity
 
 Encouraging imagination, expression, and experimentation through creative disciplines.
 
@@ -34,7 +34,7 @@ Our areas of interest include:
 - Writing and Storytelling
 - Creative Exploration
 
-What We Do
+## What We Do
 
 We create opportunities for young people to learn, experiment, collaborate, and bring their ideas to life.
 
@@ -46,15 +46,15 @@ Our activities include:
 - Research & Development: Exploring new concepts, technologies, and possibilities.
 - Creative Projects: Spaces and opportunities to develop and showcase original work.
 
-Our Mission
+## Our Mission
 
 To empower young people to explore ideas, create meaningful things, and shape the future.
 
-Our Vision
+## Our Vision
 
 A world where every young person has the opportunity, resources, and freedom to discover their potential and turn possibilities into reality.
 
-Our Values
+## Our Values
 
 - Curiosity: Never stop asking questions or exploring the unknown.
 - Creativity: Embrace imagination and original thinking.
@@ -63,7 +63,7 @@ Our Values
 - Collaboration: Achieve more by learning and creating together.
 - Integrity: Act with honesty, responsibility, and respect.
 
-Get Involved
+## Get Involved
 
 There is always something new to explore, something to create, and something to discover.
 
